@@ -27,7 +27,7 @@
 ###  Technologies Used
 
 - **Backend:** Django 5.x (Python 3.10+)
-- **Database:** SQLite (default, can be changed to PostgreSQL/MySQL)
+- **Database:** SQLite (default)
 - **Frontend:** HTML, CSS, Bootstrap 5
 - **Others:** Django Messages Framework, Django Authentication
 
